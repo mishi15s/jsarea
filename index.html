@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        while (true)
+    {
+        var ch = prompt("Welcome to area calculator📱\nPlease enter your choice\n1.rectangle\n2.cicle\n3.squaree\n4.triangle\n5.exit")
+            if (ch == "1") {
+                var l = prompt("Enter the length")
+                var b = prompt("Enter the breadth")
+                var res = Number(l) * Number(b)
+                alert("Area is " + res)
+            }
+            else if (ch == "2") {
+                var r = prompt("Enter the radius")
+                var res = 3.1416 * r * r
+                alert("Area is " + res)
+            }
+            else if (ch == "3") {
+                var s = prompt("Enter the side")
+                var res = s * s
+                alert("Area is " + res)
+            }
+            else if (ch == "4") {
+                var h = prompt("Enter the height")
+                var ba = prompt("Enter the base")
+                var res = (h * ba) / 2
+                alert("Area is " + res)
+            }
+            else if (ch == "5") {
+                break
+            }
+            else {
+                alert("Enter a choice from 1 to 5")
+            }
+    }
+  </script>
+</body>
+</html>
